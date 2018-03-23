@@ -1,0 +1,17 @@
+![](http://cdn.essay.ws/wp-content/uploads/2015/10/Example-of-Effective-Communication-in-a-Business-Environment.jpg)
+
+To create a positive work culture many organizations are shifting towards a culture of learning. Through cross-department communication, each employee and each department is given a chance to learn and share their own viewpoints with each other. The cross learning dimension helps the employees to learn about the new market trends and understand the market intelligence of their business.
+
+The major problem that a recruiter faces is the lack of response from candidates and these can be those candidates that are most appropriate for the specific job. The gap also rises when the recruiter does not create a chain of continuous follow up with the candidate. Hence as an [HR consultancy](https://www.globalhunt.in/company-profile.html) firm, a company should invest in training & learning where a recruiter is taught to build effective communication.
+
+Hiring the right candidates is the major key to a company’s success. You can have a look at the following points to get a clear idea about the reasons why effective communication is vital for companies.
+
+* **They Promote the Company’s Brand Image-** One of the main reasons why effective communication is such a vital task is because it promotes the brand image of the company. A company’s main aim should be to earn a positive image in the market. The employees represent the organization and they are the ones who make the company reputable in the market through their hard work and efficiency.
+
+* **Promotes a Good Work Culture-** The employees are the main part of an organization. It is very important for a company to maintain a positive work environment in order to motivate the employees to work harder. Effective communication will help you understand the employees better and ensure a positive work culture. If one hires the right kind of employees they will not only add to the profit-earning motive of the company but will also ensure that the work culture is friendly. This will attract other candidates to apply for jobs in the company because everyone wants to work in a company which has a good work culture.
+
+* **Adds to the Profit Earning Motive of the Company-** Another very important reason why companies must focus on effective communication is maintaining a good and strong rapport with the employees will add to the profit-earning motive of the company. If one hires the right kind of employees they will make sure that the goals of the organization are fulfilled efficiently and that too in time. In other words, the main goal of every company is to gain profit. An able employee will make sure that the company’s targets are fulfilled and it is gaining adequate profit.
+
+* **Helps in Maintaining Stability-** It is necessary for an organization to be stable. Effective communication will help you understand whether the particular employee will be able to handle the crisis situation efficiently or not. If the employees working in the organization are skilled enough, they will be able to deal with the crisis situation very effectively. Thus, ensuring the stability of the particular organization.
+
+There are many advantages of effective communication, one of the most important being it will help you overcome the daily challenges very easily and efficiently.
